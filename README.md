@@ -1,22 +1,19 @@
-# Pockee Legal Documents
+# Pockee Legal & Support
 
-This repository hosts public legal and support documents for **Pockee**.
+Public legal and support pages for the Pockee iOS app.
 
-## 中文
+## Public URLs
 
-- [隐私政策](https://sunzhengnj.github.io/pockee-privacy/)
-- [服务条款](https://sunzhengnj.github.io/pockee-privacy/terms)
-- [帮助与支持](https://sunzhengnj.github.io/pockee-privacy/support)
-- [数据与账号删除说明](https://sunzhengnj.github.io/pockee-privacy/delete-account)
+- Privacy Policy: <https://sunzhengnj.github.io/pockee-privacy/>
+- Terms of Service: <https://sunzhengnj.github.io/pockee-privacy/terms>
+- Help & Support: <https://sunzhengnj.github.io/pockee-privacy/support>
+- Account & Data Deletion: <https://sunzhengnj.github.io/pockee-privacy/delete-account>
 
-## English
+The pages support Simplified Chinese, Traditional Chinese, English, Japanese,
+and Korean. They select a language from `?lang=` or the browser language.
 
-- [Privacy Policy](https://sunzhengnj.github.io/pockee-privacy/en)
-- [Terms of Service](https://sunzhengnj.github.io/pockee-privacy/terms_en)
-- [Help & Support](https://sunzhengnj.github.io/pockee-privacy/support_en)
-- [Data & Account Deletion](https://sunzhengnj.github.io/pockee-privacy/delete-account_en)
+## Publishing
 
-## Contact
-
-Email: [5232@88.com](mailto:5232@88.com)
-
+GitHub Pages publishes the `master` branch from the repository root. The site
+is intentionally static and has no runtime dependency, analytics, advertising,
+cookies, or external fonts.
